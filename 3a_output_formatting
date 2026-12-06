@@ -28,7 +28,7 @@ def blank_result():
 
 
 def emotion_detector(text_to_analyze):
-    """Return emotion scores for text, or null values for invalid input."""
+    """Return emotion scores and the dominant emotion for text."""
     if not isinstance(text_to_analyze, str) or not text_to_analyze.strip():
         return blank_result()
 
@@ -44,6 +44,8 @@ def emotion_detector(text_to_analyze):
     except requests.RequestException:
         return blank_result()
 
+    if response.status_code == 400:
+        return blank_result()
     if response.status_code != 200:
         return blank_result()
 

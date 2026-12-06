@@ -1,9 +1,9 @@
 test_anger (test_emotion_detection.EmotionDetectorTests.test_anger) ... ok
 test_bad_request_is_invalid (test_emotion_detection.EmotionDetectorTests.test_bad_request_is_invalid) ... ok
 test_disgust (test_emotion_detection.EmotionDetectorTests.test_disgust) ... ok
-test_dominant_emotion (test_emotion_detection.EmotionDetectorTests.test_dominant_emotion) ... ok
 test_empty_text_is_invalid (test_emotion_detection.EmotionDetectorTests.test_empty_text_is_invalid) ... ok
 test_fear (test_emotion_detection.EmotionDetectorTests.test_fear) ... ok
+test_joy (test_emotion_detection.EmotionDetectorTests.test_joy) ... ok
 test_sadness (test_emotion_detection.EmotionDetectorTests.test_sadness) ... ok
 
 ----------------------------------------------------------------------
