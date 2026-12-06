@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Emotion Detector</title>
+  </head>
+  <body>
+    <main>
+      <h1>Emotion Detector</h1>
+      <label for="textToAnalyze">Text to analyze</label>
+      <input id="textToAnalyze" type="text">
+      <button id="analyzeButton" type="button">Run sentiment analysis</button>
+      <p id="system_response"></p>
+    </main>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+  </body>
+</html>
